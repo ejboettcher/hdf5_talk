@@ -1,6 +1,6 @@
 ## Environments
 
-pip install cfgrib  cartopy metpy eccodes
+pip install cfgrib cartopy metpy eccodes
 
 ## Nomads data
 https://nomads.ncep.noaa.gov/
